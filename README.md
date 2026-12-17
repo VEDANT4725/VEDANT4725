@@ -18,14 +18,15 @@
 
 ---
 
-### 📌 A Few Fun Facts
+### 📌 A Few Things About Me
 
-- 🚀 I'm building a **real-time student & interview management system** with modals, dashboards, and PostgreSQL—all without a backend (for now)!
-- 🤖 **AI-Powered Upgrade in Progress:** I’m currently integrating **AI-based features** like smart attendance prediction, resume analysis, and intelligent feedback summaries using Python and OpenAI APIs.
-- 👨‍🏫 I regularly help peers debug complex JavaScript logic and explain DSA with real-life analogies.
-- 🎯 I believe in *learning by building*, not just watching tutorials.
-- 🌟 I may still be a student, but I **work like a professional developer.** Just give me the problem, and I’ll deliver the solution (and the documentation too 😎).
-
+- 🚀 Passionate about building **scalable applications, backend systems, and real-world software solutions** using Java and Spring Boot.
+- 🤖 Exploring **Generative AI, LLM integrations, Spring AI, and intelligent application development** to bring AI capabilities into modern web applications.
+- ☕ I enjoy working on **RESTful APIs, database design, authentication, and microservices architecture**.
+- 🧠 Always curious about understanding how things work, solving challenging problems, and exploring emerging technologies.
+- 👨‍🏫 I enjoy sharing technical knowledge, helping peers debug problems, and explaining complex concepts through practical examples.
+- 🎯 I believe in *learning by building* — turning theoretical knowledge into practical experience.
+- 🌟 My goal is to grow as a software engineer who doesn't just write code but **designs reliable solutions and creates meaningful impact.**
 ---
 
 ### 🤝 Open for Opportunities
