@@ -1,10 +1,10 @@
 # 💼 Hi there 👋, I'm **Vedant Kolhe**
 
-**A Passionate Web Developer | Java Full Stack Developer | Future Tech Leader**
+**Java Full Stack Developer | Spring Boot Engineer | AI Enthusiast**
 
-🎓 I'm currently a **3rd-year Computer Science student at Medi-Caps University, Indore**, with a deep enthusiasm for building scalable, user-centric web applications and enterprise-level Java-based solutions.
+🎓 I'm currently a **Final-Year Computer Science & Engineering student at Medi-Caps University, Indore**, passionate about building scalable web applications, robust backend systems, and intelligent AI-powered solutions.
 
-💻 From developing responsive websites to architecting backend APIs, I enjoy every step of the development lifecycle. My focus is not just to write code, but to **craft experiences** that users remember.
+💻 From designing modern user interfaces to architecting secure RESTful APIs and integrating AI capabilities, I enjoy turning ideas into impactful software solutions. My focus is on writing clean, efficient, and maintainable code while continuously exploring emerging technologies and strengthening my software engineering skills.
 
 ---
 
