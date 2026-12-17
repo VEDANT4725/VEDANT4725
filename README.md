@@ -1,6 +1,6 @@
 # 💼 Hi there 👋, I'm **Vedant Kolhe**
 
-**Java Full Stack Developer | Spring Boot Engineer | AI Enthusiast**
+**Java Full Stack Developer | Backend System Engineer | AI Enthusiast**
 
 🎓 I'm currently a **Final-Year Computer Science & Engineering student at Medi-Caps University, Indore**, passionate about building scalable web applications, robust backend systems, and intelligent AI-powered solutions.
 
